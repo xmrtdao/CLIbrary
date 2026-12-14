@@ -56,16 +56,16 @@ Each entry aims to include:
 
 ## Featured Starting Points
 
-> These will be expanded as the catalog grows. Contributions welcome.
+| Entry | Category | Why it matters |
+|-------|----------|----------------|
+| [Cline](catalog/agent-clis/cline.md) | Agent CLI | Mature open coding agent with CLI/IDE paths |
+| [ACLI](catalog/tool-clis/acli.md) | Tool CLI | Spec for self-describing, agent-bootstrappable CLIs |
+| [Agent CLI Framework](catalog/harnesses/agent-cli-framework.md) | Harness | Contracts + discovery without MCP |
+| [Librarian](catalog/tool-clis/librarian.md) | Tool CLI | Local docs search purpose-built for coding agents |
+| [awesome-agent-clis](catalog/mcp-bridges/awesome-agent-clis.md) | Skills / list | SKILL.md catalog; strong complement to CLIbrary |
+| [Composio CLI](catalog/tool-clis/composio-cli.md) | Tool CLI | Meta-CLI: search & run tools across many apps |
 
-### Agent CLIs
-- Coming soon — submit PRs for Claude Code alternatives, terminal-native agents, etc.
-
-### Harnesses
-- Coming soon — security gates, role-based tool issuance, audit trails.
-
-### Tool CLIs (agent-friendly patterns)
-- Prefer CLIs that support `--json`, exit codes that mean something, and help that agents can parse.
+See [catalog/](catalog/) and [catalog/index.json](catalog/index.json) for the full structured index.
 
 ## Contributing
 
