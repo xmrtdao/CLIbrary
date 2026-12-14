@@ -1,0 +1,27 @@
+{
+  "version": "0.1.0",
+  "description": "CLIbrary machine-readable index",
+  "categories": [
+    {
+      "id": "agent-clis",
+      "name": "Agent CLIs",
+      "description": "Full agent runtimes and terminal-native coding agents"
+    },
+    {
+      "id": "harnesses",
+      "name": "Agent Harnesses",
+      "description": "Orchestration, security gates, audit, multi-agent coordination"
+    },
+    {
+      "id": "tool-clis",
+      "name": "Tool CLIs",
+      "description": "Domain and utility CLIs made agent-friendly"
+    },
+    {
+      "id": "mcp-bridges",
+      "name": "MCP / Skill Bridges",
+      "description": "MCP servers and skill wrappers around CLIs"
+    }
+  ],
+  "entries": []
+}
