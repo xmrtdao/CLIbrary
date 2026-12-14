@@ -23,5 +23,84 @@
       "description": "MCP servers and skill wrappers around CLIs"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "id": "cline",
+      "name": "Cline",
+      "category": "agent-clis",
+      "path": "catalog/agent-clis/cline.md",
+      "url": "https://github.com/cline/cline",
+      "status": "active",
+      "tags": [
+        "coding-agent",
+        "typescript",
+        "cli"
+      ]
+    },
+    {
+      "id": "acli",
+      "name": "ACLI",
+      "category": "tool-clis",
+      "path": "catalog/tool-clis/acli.md",
+      "url": "https://github.com/alpibrusl/acli",
+      "status": "active",
+      "tags": [
+        "spec",
+        "python",
+        "self-describing"
+      ]
+    },
+    {
+      "id": "agent-cli-framework",
+      "name": "Agent CLI Framework",
+      "category": "harnesses",
+      "path": "catalog/harnesses/agent-cli-framework.md",
+      "url": "https://github.com/paperfoot/agent-cli-framework",
+      "status": "active",
+      "tags": [
+        "rust",
+        "contracts",
+        "discovery"
+      ]
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "category": "tool-clis",
+      "path": "catalog/tool-clis/librarian.md",
+      "url": "https://github.com/iannuttall/librarian",
+      "status": "active",
+      "tags": [
+        "docs",
+        "search",
+        "coding-agents"
+      ]
+    },
+    {
+      "id": "awesome-agent-clis",
+      "name": "awesome-agent-clis",
+      "category": "mcp-bridges",
+      "path": "catalog/mcp-bridges/awesome-agent-clis.md",
+      "url": "https://github.com/ComposioHQ/awesome-agent-clis",
+      "status": "active",
+      "tags": [
+        "awesome-list",
+        "skills",
+        "composio"
+      ]
+    },
+    {
+      "id": "composio-cli",
+      "name": "Composio CLI",
+      "category": "tool-clis",
+      "path": "catalog/tool-clis/composio-cli.md",
+      "url": "https://composio.dev",
+      "status": "active",
+      "tags": [
+        "integrations",
+        "tools",
+        "auth"
+      ]
+    }
+  ]
 }
