@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate catalog/index.json
+        run: |
+          python3 -c "import json; json.load(open('catalog/index.json')); print('index.json OK')"
+
+      - name: Check required files exist
+        run: |
+          test -f README.md
+          test -f LICENSE
+          test -f CONTRIBUTING.md
+          test -f CODE_OF_CONDUCT.md
+          test -f SECURITY.md
+          test -f catalog/index.json
+          echo "Required files present"
+
+      - name: Markdown link check (basic)
+        run: |
+          # Lightweight check: ensure no obvious empty hrefs in README
+          ! grep -n ']()' README.md || (echo "Empty links found" && exit 1)
+          echo "Basic markdown checks passed"
