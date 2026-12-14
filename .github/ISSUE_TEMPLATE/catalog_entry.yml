@@ -1,0 +1,42 @@
+name: Catalog entry proposal
+description: Propose a new CLI / harness / tool for the catalog
+title: "[Entry] "
+labels: ["catalog", "enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool / project name
+      placeholder: e.g. awesome-agent-cli
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Repository or homepage URL
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - agent-clis
+        - harnesses
+        - tool-clis
+        - mcp-bridges
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is this useful for agents?
+      description: Structured output? Clear help? Existing skill/MCP? Safety model?
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Install / usage notes
+      description: Preferred install command and any agent-relevant flags
